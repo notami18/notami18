@@ -29,10 +29,10 @@
   <img src="https://skillicons.dev/icons?i=react,vite,vitest,pnpm,kotlin,androidstudio,cs,dotnet,go,python&perline=10" alt="Otras tecnologías"/>
 </p>
 
-**Backend:** Node.js · TypeScript · NestJS · Express · Serverless Framework
-**AWS:** Lambda · API Gateway · Cognito · DynamoDB · KMS · Secrets Manager · CloudFormation
-**Seguridad:** OAuth 2.0 / OIDC · JWT · Lambda Authorizers · RBAC
-**Calidad:** Vitest · Jest · Conventional Commits · GitFlow · CI/CD
+- **Backend:** Node.js · TypeScript · NestJS · Express · Serverless Framework
+- **AWS:** Lambda · API Gateway · Cognito · DynamoDB · KMS · Secrets Manager · CloudFormation
+- **Seguridad:** OAuth 2.0 / OIDC · JWT · Lambda Authorizers · RBAC
+- **Calidad:** Vitest · Jest · Conventional Commits · GitFlow · CI/CD
 
 ### 🚀 Proyectos destacados
 
@@ -42,12 +42,6 @@
 | [**ms-location-tracking-service**](https://github.com/notami18/ms-location-tracking-service) | API serverless para rastrear ubicación de dispositivos con consultas geoespaciales. | Node.js · Express · MongoDB · AWS Lambda |
 | [**locationDevice**](https://github.com/notami18/locationDevice) | App Android que reporta la ubicación del dispositivo por MQTT. | Kotlin · Jetpack Compose · MQTT |
 | [**metro-presentation**](https://github.com/notami18/metro-presentation) · [demo](https://notami18.github.io/metro-presentation/) | Presentación web interactiva. | React · Vite |
-
-### 📊 Actividad
-
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notami18&layout=compact&hide_border=true&langs_count=8" alt="Lenguajes más usados"/>
-</p>
 
 ---
 <p align="center"><i>¿Hablamos de arquitectura, auth o finanzas? Escríbeme 🤙</i></p>
